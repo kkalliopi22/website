@@ -14,11 +14,9 @@
   var y = document.getElementById('year'); if(y) y.textContent = new Date().getFullYear();
 
   /* ---- split-letter hero stagger ---- */
-  if(!reduce){
-    document.querySelectorAll('#heroH1 .word i').forEach(function(el,i){
-      el.style.animationDelay = (0.15 + i*0.09) + 's';
-    });
-  }
+  document.querySelectorAll('#heroH1 .word i').forEach(function(el,i){
+    el.style.animationDelay = (0.15 + i*0.09) + 's';
+  });
 
   /* ---- marquee duplication for seamless loop ---- */
   var mq = document.getElementById('marquee');
@@ -53,7 +51,7 @@
     if(toTop) toTop.classList.toggle('show', st>520);
   }
   window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
-  if(toTop) toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior: reduce?'auto':'smooth'}); });
+  if(toTop) toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
 
   /* ---- scroll-spy ---- */
   var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
@@ -93,7 +91,6 @@
   function countUp(el){
     var target = parseInt(el.getAttribute('data-count'),10);
     var suffix = el.getAttribute('data-suffix')||'';
-    if(reduce){ el.textContent = target.toLocaleString('el-GR')+suffix; return; }
     var dur=1400, t0=performance.now();
     requestAnimationFrame(function step(now){
       var p = Math.min((now-t0)/dur,1);
@@ -128,7 +125,6 @@
   /* ---- ripple ---- */
   document.querySelectorAll('.btn').forEach(function(b){
     b.addEventListener('click', function(ev){
-      if(reduce) return;
       var r=this.getBoundingClientRect(), s=Math.max(r.width,r.height);
       var sp=document.createElement('span'); sp.className='ripple';
       sp.style.width=sp.style.height=s+'px';

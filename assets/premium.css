@@ -436,9 +436,8 @@ footer{background:var(--cream);color:var(--muted);padding:54px 0 34px;border-top
   .to-top{right:16px;bottom:16px;width:46px;height:46px}
 }
 @media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
-  .reveal{opacity:1!important;transform:none!important}
-  .hero h1 .word i{transform:none!important}
-  .hero-copy,.hero-actions,.hero-meta,.ecg-wrap{opacity:1!important}
+  html{scroll-behavior:auto}
+  .ecg-line{animation-duration:9s}
+  .marquee-track{animation-duration:36s}
   .glow{display:none}
 }
