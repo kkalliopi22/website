@@ -8,6 +8,7 @@
 (function(){
   "use strict";
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var supportsIO = 'IntersectionObserver' in window;
 
   /* ---- year ---- */
   var y = document.getElementById('year'); if(y) y.textContent = new Date().getFullYear();
@@ -19,11 +20,23 @@
     });
   }
 
+  /* ---- marquee duplication for seamless loop ---- */
+  var mq = document.getElementById('marquee');
+  if(mq && !mq.getAttribute('data-cloned')){
+    mq.innerHTML += mq.innerHTML;
+    mq.setAttribute('data-cloned', 'true');
+  }
+
   /* ---- staggered reveal ---- */
-  var io = new IntersectionObserver(function(es){
-    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }});
-  }, {threshold:.14, rootMargin:'0px 0px -8% 0px'});
-  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if(supportsIO){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }});
+    }, {threshold:.14, rootMargin:'0px 0px -8% 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
   document.querySelectorAll('.exam-grid, .stats-grid, .cred-list, .svc-list').forEach(function(g){
     g.querySelectorAll('.reveal, .exam').forEach(function(el,i){ el.style.transitionDelay = (i*0.07)+'s'; });
   });
@@ -46,7 +59,7 @@
   var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
   var secs = navLinks.map(function(a){ return {a:a, sec:document.querySelector(a.getAttribute('href'))}; })
                      .filter(function(o){ return o.sec; });
-  if(secs.length){
+  if(secs.length && supportsIO){
     var spy = new IntersectionObserver(function(es){
       es.forEach(function(e){
         if(e.isIntersecting){
@@ -89,10 +102,15 @@
       if(p<1) requestAnimationFrame(step);
     });
   }
-  var cObs = new IntersectionObserver(function(es){
-    es.forEach(function(e){ if(e.isIntersecting){ countUp(e.target); cObs.unobserve(e.target); }});
-  }, {threshold:.6});
-  document.querySelectorAll('[data-count]').forEach(function(el){ cObs.observe(el); });
+  var countEls = Array.prototype.slice.call(document.querySelectorAll('[data-count]'));
+  if(supportsIO){
+    var cObs = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ countUp(e.target); cObs.unobserve(e.target); }});
+    }, {threshold:.6});
+    countEls.forEach(function(el){ cObs.observe(el); });
+  } else {
+    countEls.forEach(countUp);
+  }
 
   /* ---- magnetic buttons ---- */
   if(!reduce && window.matchMedia('(pointer:fine)').matches){
@@ -130,10 +148,6 @@
       glow.style.transform='translate('+cx+'px,'+cy+'px) translate(-50%,-50%)';
       raf=requestAnimationFrame(loop); }
   }
-
-  /* ---- marquee duplication for seamless loop ---- */
-  var mq = document.getElementById('marquee');
-  if(mq) mq.innerHTML += mq.innerHTML;
 
   /* ===== OPENING HOURS LOGIC (live) ===== */
   // schedule[day] = array of [startMin, endMin]; day 0 = Sunday
