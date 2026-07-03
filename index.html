@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Καλλιόπη Κολοβού — Νοσηλευτική Υποστήριξη Ιατρείων &amp; Κατ' Οίκον Φροντίδα | Γαλάτσι</title>
+<meta name="description" content="Καλλιόπη Κολοβού — Επαγγελματίας Νοσηλεύτρια. Νοσηλευτική υποστήριξη ιατρείων &amp; διαγνωστικών κέντρων, κατ' οίκον φροντίδα, αιμοληψίες, ενέσεις, οροθεραπείες, αλλαγές τραυμάτων &amp; μετεγχειρητική φροντίδα. Γαλάτσι, Αθήνα." />
+<meta name="theme-color" content="#0b7c5e" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/premium.css" />
+<style>
+  :root{
+    --accent:#10a07a;        /* caring medical green */
+    --accent-deep:#0b7c5e;
+    --gold:#2f7fb0;          /* medical blue accent */
+    --hero-bg:none;
+  }
+  /* credit line in footer */
+  .cb-credit{margin-top:14px;font-size:12.5px;color:var(--muted);text-align:center}
+  .cb-credit a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+  .cb-credit a:hover{color:var(--accent-deep)}
+  /* small social row */
+  .foot-social{display:flex;gap:12px;align-items:center;margin-top:4px}
+  .foot-social a{width:38px;height:38px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--ink-2);transition:.25s ease}
+  .foot-social a:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+  .foot-social svg{width:17px;height:17px}
+</style>
+</head>
+<body>
+<div class="glow" id="glow"></div>
+<div class="progress" id="progress"></div>
+<div class="overlay" id="overlay"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="topbar" id="topbar">
+  <div class="shell nav">
+    <a class="brand" href="#top" aria-label="Καλλιόπη Κολοβού — Νοσηλευτική Υποστήριξη">
+      <span class="brand-mark">
+        <svg viewBox="0 0 46 46" fill="none">
+          <circle cx="23" cy="23" r="22" stroke="currentColor" stroke-width="1.4"/>
+          <path d="M23 13v20M13 23h20" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand-txt"><strong>Καλλιόπη Κολοβού</strong><span>Νοσηλευτική Υποστήριξη</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#about">Η Νοσηλεύτρια</a>
+      <a href="#services">Υπηρεσίες</a>
+      <a href="#exams">Νοσηλευτικές Πράξεις</a>
+      <a href="#hours">Ωράριο</a>
+      <a href="#reviews">Κριτικές</a>
+    </nav>
+    <div class="nav-side">
+      <a class="nav-phone" href="tel:+306988235599">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+        698 823 5599
+      </a>
+      <a class="btn primary" href="#contact" data-magnetic>Ραντεβού</a>
+      <div class="hamburger" id="hamburger" aria-label="Μενού"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ DRAWER ============ -->
+<aside class="drawer" id="drawer">
+  <a class="dlink" href="#about">Η Νοσηλεύτρια <b>01</b></a>
+  <a class="dlink" href="#services">Υπηρεσίες <b>02</b></a>
+  <a class="dlink" href="#exams">Νοσηλευτικές Πράξεις <b>03</b></a>
+  <a class="dlink" href="#hours">Ωράριο <b>04</b></a>
+  <a class="dlink" href="#reviews">Κριτικές <b>05</b></a>
+  <a class="btn primary" href="#contact">Κλείστε Ραντεβού</a>
+</aside>
+
+<main id="top">
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="shell">
+    <div class="hero-text">
+      <div class="eyebrow">Νοσηλεύτρια · Γαλάτσι, Αθήνα</div>
+      <h1 id="heroH1">
+        <span class="word"><i>Μαζί</i></span> <span class="word"><i>με</i></span> <span class="word"><i>τον</i></span> <span class="word"><i>γιατρό,</i></span><br>
+        <span class="word"><i class="it">δίπλα</i></span> <span class="word"><i class="it">στον</i></span> <span class="word"><i class="it">ασθενή.</i></span>
+      </h1>
+      <p class="hero-copy">Εξειδικευμένη νοσηλευτική υποστήριξη σε ιατρεία, διαγνωστικά κέντρα και κατ' οίκον — με υπευθυνότητα, εχεμύθεια και πραγματική φροντίδα σε κάθε ασθενή.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#contact" data-magnetic>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          Κλείστε Ραντεβού
+        </a>
+        <a class="btn ghost" href="#services">Δείτε τις Υπηρεσίες</a>
+      </div>
+      <div class="hero-meta">
+        <div class="m"><strong>Κατ' οίκον</strong><span>&amp; σε ιατρεία</span></div>
+        <div class="m"><strong>Άμεση</strong><span>Ανταπόκριση</span></div>
+        <div class="m"><strong>Πλήρης</strong><span>Εχεμύθεια</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="ecg-wrap">
+    <svg viewBox="0 0 1440 120" preserveAspectRatio="none" width="100%" height="120">
+      <path class="ecg-line" pathLength="1000" d="M0,60 L260,60 L290,60 L305,30 L320,90 L335,60 L520,60 L545,60 L560,20 L578,100 L596,60 L760,60 L788,60 L803,34 L818,86 L833,60 L1010,60 L1040,60 L1056,24 L1074,96 L1092,60 L1260,60 L1290,60 L1305,32 L1320,88 L1335,60 L1440,60"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marquee">
+    <span>Αιμοληψίες</span><span>Φλεβοκεντήσεις</span><span>Ενέσεις &amp; Οροθεραπείες</span><span>Αλλαγές Τραυμάτων</span><span>Μετεγχειρητική Φροντίδα</span><span>Κατ' Οίκον Νοσηλεία</span><span>Παιδιατρική Υποστήριξη</span>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="section about" id="about">
+  <div class="shell">
+    <div class="about-grid">
+      <div class="about-figure reveal">
+        <img src="IMG_8228.jpeg" alt="Καλλιόπη Κολοβού — εμπειρία σε ΜΕΝΝ και νεογνολογική φροντίδα" />
+        <div class="tag"><strong>RN</strong><span>Επαγγελματίας Νοσηλεύτρια</span></div>
+      </div>
+      <div class="about-body">
+        <div class="kicker"><span class="num">01</span> Η Νοσηλεύτρια</div>
+        <h2>Καλλιόπη <em>Κολοβού</em></h2>
+        <p class="intro reveal">«Μαζί με τον γιατρό, δίπλα στον ασθενή — με φροντίδα, υπευθυνότητα και σεβασμό σε κάθε άνθρωπο.»</p>
+        <p class="reveal">Επαγγελματίας νοσηλεύτρια με εμπειρία στην υποστήριξη ιατρείων διαφόρων ειδικοτήτων — από Παιδιατρικά έως Πλαστικής Χειρουργικής — καθώς και σε διαγνωστικά κέντρα και στην κατ' οίκον νοσηλευτική φροντίδα. Κάθε περιστατικό αντιμετωπίζεται με κλινική ακρίβεια, διακριτικότητα και ανθρώπινη προσέγγιση.</p>
+        <ul class="cred-list reveal">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 11a4 4 0 1 0-8 0M2 21v-1a6 6 0 0 1 6-6h0M14 14h7M17.5 10.5v7"/></svg><span><b>Συνεργασία με ιατρούς</b> — Υποστήριξη ιατρείων, κλινικών &amp; διαγνωστικών κέντρων</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 3l9 6.5V21a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span><b>Κατ' οίκον &amp; σε ιατρεία</b> — Νοσηλευτική φροντίδα εκεί που τη χρειάζεστε</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><b>Παιδιατρική νοσηλευτική</b> — Υποστήριξη παιδιών &amp; οικογενειών όταν απαιτείται</span></li>
+        </ul>
+        <a class="btn primary" href="#contact" data-magnetic style="margin-top:32px">Επικοινωνήστε μαζί μου</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="services">
+  <div class="shell">
+    <div class="shead reveal">
+      <div>
+        <div class="kicker"><span class="num">02</span> Πεδία Υποστήριξης</div>
+        <h2>Υπηρεσίες <em>νοσηλευτικής φροντίδας</em></h2>
+      </div>
+      <p class="lead">Από την υποστήριξη ιατρικών πράξεων έως την κατ' οίκον νοσηλεία. Επιλέξτε για περισσότερα.</p>
+    </div>
+    <div class="svc-list" id="svcList">
+      <article class="svc-row reveal">
+        <div class="svc-head"><span class="no">01</span><h3>Νοσηλευτική Υποστήριξη Ιατρείων</h3><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></div>
+        <div class="svc-body"><div class="svc-body-inner">Υποστήριξη ιατρείων Παιδιατρικών, Πλαστικής Χειρουργικής και λοιπών ειδικοτήτων — υποβοήθηση ιατρικών πράξεων, προετοιμασία και υποβοήθηση επεμβάσεων, αλλαγές τραυμάτων.<div class="feats"><span>Υποβοήθηση επεμβάσεων</span><span>Προετοιμασία ασθενούς</span><span>Αλλαγές τραυμάτων</span></div></div></div>
+      </article>
+      <article class="svc-row reveal">
+        <div class="svc-head"><span class="no">02</span><h3>Κατ' Οίκον Νοσηλευτική Φροντίδα</h3><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></div>
+        <div class="svc-body"><div class="svc-body-inner">Ολοκληρωμένη νοσηλευτική φροντίδα στο σπίτι — μετεγχειρητική φροντίδα, ενέσεις, οροθεραπείες και περιποίηση τραυμάτων, με ασφάλεια και διακριτικότητα.<div class="feats"><span>Μετεγχειρητική φροντίδα</span><span>Ενέσεις &amp; οροθεραπείες</span><span>Περιποίηση τραυμάτων</span></div></div></div>
+      </article>
+      <article class="svc-row reveal">
+        <div class="svc-head"><span class="no">03</span><h3>Αιμοληψίες &amp; Φλεβοκεντήσεις</h3><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></div>
+        <div class="svc-body"><div class="svc-body-inner">Αιμοληψίες και φλεβοκεντήσεις σε ιατρείο ή κατ' οίκον, καθώς και υποστήριξη διαγνωστικών κέντρων — αιμοληψίες, αξονικός και μαγνητικός τομογράφος.<div class="feats"><span>Αιμοληψίες</span><span>Φλεβοκεντήσεις</span><span>Υποστήριξη διαγνωστικών</span></div></div></div>
+      </article>
+      <article class="svc-row reveal">
+        <div class="svc-head"><span class="no">04</span><h3>Παιδιατρική Νοσηλευτική &amp; Οικογένειες</h3><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></div>
+        <div class="svc-body"><div class="svc-body-inner">Παιδιατρική νοσηλευτική υποστήριξη και έκτακτη φροντίδα για οικογένειες με παιδιά — με ηρεμία, υπομονή και εξειδικευμένη προσέγγιση.<div class="feats"><span>Παιδιατρική φροντίδα</span><span>Έκτακτη υποστήριξη</span><span>Υποστήριξη οικογένειας</span></div></div></div>
+      </article>
+      <article class="svc-row reveal">
+        <div class="svc-head"><span class="no">05</span><h3>Συνεργασία &amp; Γραμματειακή Υποστήριξη</h3><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></div>
+        <div class="svc-body"><div class="svc-body-inner">Συνεργασία με ιατρούς, κλινικές και διαγνωστικά κέντρα, με γραμματειακή υποστήριξη ιατρείων και ηλεκτρονική συνταγογράφηση για ομαλή καθημερινή λειτουργία.<div class="feats"><span>Ηλεκτρονική συνταγογράφηση</span><span>Γραμματειακή υποστήριξη</span><span>Οργάνωση ιατρείου</span></div></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXAMS / NURSING PROCEDURES ============ -->
+<section class="section exams" id="exams">
+  <div class="shell">
+    <div class="shead reveal">
+      <div>
+        <div class="kicker"><span class="num">03</span> Νοσηλευτικές Πράξεις</div>
+        <h2>Φροντίδα <em>σε ιατρείο &amp; κατ' οίκον</em></h2>
+      </div>
+      <p class="lead">Όλες οι βασικές νοσηλευτικές πράξεις, με ασφάλεια και προσοχή — εκεί που τις χρειάζεστε.</p>
+    </div>
+    <div class="exam-grid">
+      <article class="exam reveal"><span class="home-tag">Κατ' οίκον</span><div><span class="enum">01</span><div class="eico"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 5c5 7 9 11 9 16a9 9 0 0 1-18 0c0-5 4-9 9-16Z"/></svg></div></div><div><h4>Αιμοληψίες</h4><p>Λήψη αίματος με ασφάλεια, σε ιατρείο ή στο σπίτι σας.</p></div></article>
+      <article class="exam reveal"><span class="home-tag">Κατ' οίκον</span><div><span class="enum">02</span><div class="eico"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M28 8 8 28M22 6l12 12M14 22l4 4M10 26l4 4"/></svg></div></div><div><h4>Φλεβοκεντήσεις</h4><p>Τοποθέτηση φλεβοκαθετήρα από εξειδικευμένο χέρι.</p></div></article>
+      <article class="exam reveal"><span class="home-tag">Κατ' οίκον</span><div><span class="enum">03</span><div class="eico"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M26 6 34 14M30 10 16 24l-6 2 2-6L26 6M10 26l-4 8 8-4"/></svg></div></div><div><h4>Ενέσεις</h4><p>Ενδομυϊκές &amp; υποδόριες ενέσεις, με τήρηση πρωτοκόλλων.</p></div></article>
+      <article class="exam reveal"><span class="home-tag">Κατ' οίκον</span><div><span class="enum">04</span><div class="eico"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 4h4v8h-4zM16 12h8l-1 14a3 3 0 0 1-6 0zM20 30v6"/></svg></div></div><div><h4>Οροθεραπείες</h4><p>Χορήγηση ορών &amp; ενδοφλέβιας θεραπείας με παρακολούθηση.</p></div></article>
+      <article class="exam reveal"><span class="home-tag">Κατ' οίκον</span><div><span class="enum">05</span><div class="eico"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 16c4-6 20-6 24 0M12 16v6a8 8 0 0 0 16 0v-6M16 30h8"/></svg></div></div><div><h4>Περιποίηση Τραυμάτων</h4><p>Καθαρισμός, αλλαγές &amp; φροντίδα τραυμάτων κατ' οίκον.</p></div></article>
+      <article class="exam reveal"><span class="home-tag">Κατ' οίκον</span><div><span class="enum">06</span><div class="eico"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6v8M16 10h8M8 20h24l-2 12a3 3 0 0 1-3 3H13a3 3 0 0 1-3-3z"/></svg></div></div><div><h4>Μετεγχειρητική Φροντίδα</h4><p>Φροντίδα &amp; παρακολούθηση μετά από επέμβαση, στο σπίτι.</p></div></article>
+      <article class="exam reveal"><div><span class="enum">07</span><div class="eico"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4h12l4 4v28H12zM10 8H8v28h16M16 16h8M16 22h8M16 28h5"/></svg></div></div><div><h4>Ηλεκτρονική Συνταγογράφηση</h4><p>Υποστήριξη στην έκδοση &amp; διαχείριση ηλεκτρονικών συνταγών.</p></div></article>
+      <article class="exam reveal"><div><span class="enum">08</span><div class="eico"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="9" width="28" height="22" rx="2"/><path d="M6 15h28M12 21h8M12 25h12"/></svg></div></div><div><h4>Γραμματειακή Υποστήριξη</h4><p>Οργάνωση ραντεβού &amp; γραμματειακή υποστήριξη ιατρείων.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats">
+  <div class="shell stats-grid">
+    <div class="stat reveal"><strong data-count="10" data-suffix="+">0</strong><span>Νοσηλευτικές υπηρεσίες</span></div>
+    <div class="stat reveal"><strong>Κατ' οίκον</strong><span>&amp; σε ιατρεία</span></div>
+    <div class="stat reveal"><strong data-count="100" data-suffix="%">0</strong><span>Εξατομικευμένη φροντίδα</span></div>
+    <div class="stat reveal"><strong>Πλήρης</strong><span>Εχεμύθεια &amp; ασφάλεια</span></div>
+  </div>
+</section>
+
+<!-- ============ HOURS ============ -->
+<section class="section hours" id="hours">
+  <div class="shell">
+    <div class="shead reveal">
+      <div>
+        <div class="kicker"><span class="num">04</span> Διαθεσιμότητα</div>
+        <h2>Ωράριο <em>προσαρμοσμένο στις ανάγκες σας</em></h2>
+      </div>
+      <p class="lead">Η φροντίδα οργανώνεται με ραντεβού &amp; ανά ώρα. Η σημερινή ημέρα επισημαίνεται αυτόματα.</p>
+    </div>
+    <div class="hours-grid">
+      <div class="hours-table reveal" id="hoursTable">
+        <div class="hrow" data-day="1"><span class="day">Δευτέρα</span><span class="time">08:00–21:00</span></div>
+        <div class="hrow" data-day="2"><span class="day">Τρίτη</span><span class="time">08:00–21:00</span></div>
+        <div class="hrow" data-day="3"><span class="day">Τετάρτη</span><span class="time">08:00–21:00</span></div>
+        <div class="hrow" data-day="4"><span class="day">Πέμπτη</span><span class="time">08:00–21:00</span></div>
+        <div class="hrow" data-day="5"><span class="day">Παρασκευή</span><span class="time">08:00–21:00</span></div>
+        <div class="hrow" data-day="6"><span class="day">Σάββατο</span><span class="time">09:00–18:00</span></div>
+        <div class="hrow" data-day="0"><span class="day">Κυριακή</span><span class="time closed">Κατόπιν συνεννόησης</span></div>
+      </div>
+      <div class="hours-aside reveal">
+        <div class="now-status"><span class="dot" id="dotAside"></span><span id="statusAside">Έλεγχος…</span></div>
+        <p class="now-sub" id="subAside">&nbsp;</p>
+        <div class="live-clock" id="liveClock">--:--</div>
+        <div class="live-date" id="liveDate">&nbsp;</div>
+        <a class="btn light" href="tel:+306988235599" style="margin-bottom:12px">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+          698 823 5599
+        </a>
+        <a class="btn outline-light" href="#contact">Κλείστε ραντεβού</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="section reviews" id="reviews">
+  <div class="shell">
+    <div class="shead reveal">
+      <div>
+        <div class="kicker"><span class="num">05</span> Εμπειρίες Ασθενών</div>
+        <h2>Τι λένε όσοι με <em>εμπιστεύτηκαν</em></h2>
+      </div>
+      <p class="lead">Φροντίδα με ανθρώπινο πρόσωπο — σε κάθε ραντεβού, σε κάθε επίσκεψη.</p>
+    </div>
+    <div class="rev-track" id="revTrack">
+      <article class="rev-card"><div class="stars">★★★★★</div><p>«Ήρθε στο σπίτι για τη μετεγχειρητική φροντίδα της μητέρας μου. Υπευθυνότητα, καθαριότητα και τόση υπομονή — νιώσαμε απόλυτη ασφάλεια.»</p><div class="rev-who"><span class="av">Ε</span><div><b>Ελένη Π.</b><span>Φροντίδα οικογένειας</span></div></div></article>
+      <article class="rev-card"><div class="stars">★★★★★</div><p>«Αιμοληψία κατ' οίκον χωρίς ταλαιπωρία. Διακριτική, επαγγελματίας και πολύ ευγενική. Τη συστήνω ανεπιφύλακτα.»</p><div class="rev-who"><span class="av">Γ</span><div><b>Γιώργος Μ.</b><span>Ασθενής</span></div></div></article>
+      <article class="rev-card"><div class="stars">★★★★★</div><p>«Στηρίζει το ιατρείο μας σε καθημερινή βάση. Άριστη συνεργασία, οργάνωση και απόλυτη εμπιστοσύνη με τους ασθενείς.»</p><div class="rev-who"><span class="av">Δ</span><div><b>Δρ. Δ. Αντωνίου</b><span>Συνεργαζόμενος ιατρός</span></div></div></article>
+      <article class="rev-card"><div class="stars">★★★★★</div><p>«Με το παιδί μου ήταν υπέροχη — ήρεμη και γλυκιά. Μας έλυσε τα χέρια σε μια δύσκολη στιγμή.»</p><div class="rev-who"><span class="av">Μ</span><div><b>Μαρία Κ.</b><span>Παιδιατρική υποστήριξη</span></div></div></article>
+    </div>
+    <div class="rev-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Σύρετε για περισσότερες κριτικές</div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+  <div class="shell">
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="kicker"><span class="num">06</span> Επικοινωνία</div>
+        <h2>Κλείστε το <em>ραντεβού</em> σας</h2>
+        <p class="clead">Είμαι εδώ για κάθε ανάγκη νοσηλευτικής φροντίδας — σε ιατρείο, διαγνωστικό κέντρο ή στο σπίτι σας. Επικοινωνήστε τηλεφωνικά ή με email.</p>
+        <ul class="cinfo">
+          <li><a href="tel:+306988235599"><span class="ci-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></span><div><b>698 823 5599</b><span>Τηλέφωνο &amp; ραντεβού</span></div></a></li>
+          <li><a href="mailto:kkalliopi22@gmail.com"><span class="ci-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><div><b>kkalliopi22@gmail.com</b><span>Email επικοινωνίας</span></div></a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=Γαλάτσι+Αθήνα" target="_blank" rel="noopener"><span class="ci-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><div><b>Γαλάτσι, Αθήνα</b><span>Περιοχή εξυπηρέτησης &amp; κατ' οίκον</span></div></a></li>
+          <li><div><span class="ci-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><div><b id="contactToday">Ωράριο σήμερα</b><span id="contactHours">Δείτε αναλυτικό ωράριο</span></div></div></li>
+        </ul>
+        <a class="btn primary" href="tel:+306988235599" data-magnetic style="margin-top:30px">Καλέστε τώρα</a>
+      </div>
+      <div class="map-card reveal">
+        <iframe title="Χάρτης — Γαλάτσι, Αθήνα" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-consent-src="https://www.google.com/maps?q=%CE%93%CE%B1%CE%BB%CE%AC%CF%84%CF%83%CE%B9%20%CE%91%CE%B8%CE%AE%CE%BD%CE%B1&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="shell">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <strong>Καλλιόπη Κολοβού</strong>
+        <span>Νοσηλευτική Υποστήριξη · Γαλάτσι</span>
+        <div class="foot-social">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        </div>
+      </div>
+      <nav class="foot-nav">
+        <a href="#about">Η Νοσηλεύτρια</a><a href="#services">Υπηρεσίες</a><a href="#exams">Νοσηλευτικές Πράξεις</a><a href="#hours">Ωράριο</a><a href="#contact">Επικοινωνία</a>
+      </nav>
+    </div>
+    <div class="foot-legal">
+      <a href="legal/terms.html">Όροι Χρήσης</a><span class="sep">·</span>
+      <a href="legal/privacy.html">Πολιτική Απορρήτου</a><span class="sep">·</span>
+      <a href="legal/cookies.html">Πολιτική Cookies</a><span class="sep">·</span>
+      <a href="legal/cookie-terms.html">Όροι Cookies</a><span class="sep">·</span>
+      <a href="#" data-cookie-settings>Ρυθμίσεις Cookies</a>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Καλλιόπη Κολοβού — Νοσηλευτική Υποστήριξη.</span>
+      <span>Γαλάτσι, Αθήνα · 698 823 5599</span>
+    </div>
+    <p class="cb-credit">
+      Made by
+      <a href="https://clinicbrain.gr/?utm_source=client-site&utm_medium=footer&utm_campaign=made-by" target="_blank" rel="noopener noreferrer">CLINICBRAIN</a>
+    </p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Επιστροφή στην κορυφή">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+  /* Διαθεσιμότητα: Δευτ–Παρ 08:00–21:00, Σάβ 09:00–18:00, Κυρ κατόπιν συνεννόησης */
+  window.CLINIC_SCHEDULE = {
+    1:[[480,1260]],
+    2:[[480,1260]],
+    3:[[480,1260]],
+    4:[[480,1260]],
+    5:[[480,1260]],
+    6:[[540,1080]],
+    0:[]
+  };
+</script>
+<script src="assets/premium.js"></script>
+<script src="cookie-consent.js"></script>
+</body>
+</html>
