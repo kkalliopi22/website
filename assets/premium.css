@@ -437,7 +437,9 @@ footer{background:var(--cream);color:var(--muted);padding:54px 0 34px;border-top
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .ecg-line{animation-duration:9s}
-  .marquee-track{animation-duration:36s}
+  .ecg-line,.dot.on::after{animation:none!important}
+  .reveal{opacity:1!important;transform:none!important}
+  .hero h1 .word i{transform:none!important}
+  .hero-copy,.hero-actions,.hero-meta,.hero-mobile-art,.ecg-wrap{opacity:1!important}
   .glow{display:none}
 }
