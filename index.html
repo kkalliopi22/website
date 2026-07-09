@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Καλλιόπη Κολοβού — Νοσηλευτική Υποστήριξη Ιατρείων &amp; Κατ' Οίκον Φροντίδα | Γαλάτσι</title>
 <meta name="description" content="Καλλιόπη Κολοβού — Επαγγελματίας Νοσηλεύτρια με 20 χρόνια εμπειρίας &amp; εξειδίκευση στην παιδιατρική και νεογνική νοσηλευτική. Νοσηλευτική υποστήριξη ιατρείων &amp; διαγνωστικών κέντρων, κατ' οίκον φροντίδα, αιμοληψίες, ενέσεις, αλλαγές τραυμάτων &amp; μετεγχειρητική φροντίδα. Γαλάτσι, Αθήνα." />
-<meta name="theme-color" content="#0b7c5e" />
+<meta name="theme-color" content="#062948" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/premium.css?v=20260703-motion3" />
 <style>
   :root{
-    --accent:#10a07a;        /* caring medical green */
-    --accent-deep:#0b7c5e;
-    --gold:#2f7fb0;          /* medical blue accent */
+    --accent:#2f7891;        /* logo teal */
+    --accent-deep:#062948;
+    --gold:#6faec1;          /* logo light blue accent */
     --hero-bg:none;
   }
   /* credit line in footer */
@@ -29,8 +29,8 @@
   /* pre-slogan tagline above hero H1 */
   .hero-pre{font-family:"Fraunces",serif;font-style:italic;font-size:18px;color:var(--accent-deep);margin:0 0 12px;font-weight:500;opacity:0;animation:fade .9s var(--ease) .35s forwards}
   /* viber note in about figure */
-  .viber-note{display:inline-flex;align-items:center;gap:9px;margin-top:20px;padding:11px 16px;border-radius:14px;background:#f3ecff;color:#5b2b9c;font-size:13.5px;font-weight:600;text-decoration:none;transition:.25s ease}
-  .viber-note:hover{background:#7360f2;color:#fff}
+  .viber-note{display:inline-flex;align-items:center;gap:9px;margin-top:20px;padding:11px 16px;border-radius:14px;background:#e6f2f6;color:var(--accent-deep);font-size:13.5px;font-weight:600;text-decoration:none;transition:.25s ease}
+  .viber-note:hover{background:var(--accent);color:#fff}
   .viber-note svg{width:19px;height:19px;flex:none}
   /* service areas list */
   .areas{margin-top:26px;display:flex;flex-wrap:wrap;gap:9px}
@@ -39,7 +39,7 @@
   .areas a:hover{background:var(--accent);border-color:var(--accent);color:#fff}
   .areas-note{margin-top:16px;font-size:13.5px;color:var(--muted)}
   .areas-note b{color:var(--ink)}
-  @media(max-width:720px){.hero-pre{font-size:15px;text-align:center}}
+  @media(max-width:720px){.hero-pre{font-size:clamp(19px,5.4vw,24px);line-height:1.28;text-align:center;margin-bottom:16px}}
   /* 6-item stats band */
   .stats-6{grid-template-columns:repeat(3,1fr)!important;gap:34px 30px}
   @media(max-width:720px){.stats-6{grid-template-columns:1fr 1fr!important;gap:36px 20px}}
@@ -54,12 +54,7 @@
 <header class="topbar" id="topbar">
   <div class="shell nav">
     <a class="brand" href="#top" aria-label="Καλλιόπη Κολοβού — Νοσηλευτική Υποστήριξη">
-      <span class="brand-mark">
-        <svg viewBox="0 0 46 46" fill="none">
-          <circle cx="23" cy="23" r="22" stroke="currentColor" stroke-width="1.4"/>
-          <path d="M23 13v20M13 23h20" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
-        </svg>
-      </span>
+      <span class="brand-mark"><img class="brand-logo" src="assets/logo.jpg" alt="" width="52" height="52"></span>
       <span class="brand-txt"><strong>Καλλιόπη Κολοβού</strong><span>Νοσηλευτική Υποστήριξη</span></span>
     </a>
     <nav class="nav-links">
