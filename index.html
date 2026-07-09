@@ -9,13 +9,49 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/premium.css?v=20260703-motion3" />
+<link rel="stylesheet" href="assets/premium.css?v=20260709" />
 <style>
   :root{
     --accent:#2f7891;        /* logo teal */
     --accent-deep:#062948;
     --gold:#6faec1;          /* logo light blue accent */
-    --hero-bg:none;
+    /* --hero-bg:url('assets/hero-bg.png'); */
+  }
+  .hero {
+    background-image: url('assets/hero-bg.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+  }
+  .hero::before {
+    background: rgba(6, 27, 46, 0.6) !important; /* Σκούρο φίλτρο */
+  }
+  .hero h1, .hero .hero-copy, .hero-pre, .eyebrow {
+    color: #ffffff !important;
+  }
+  .hero h1 .it {
+    color: #8ce1f9 !important;
+  }
+  .hero-actions .btn.ghost {
+    color: #ffffff !important;
+    border-color: rgba(255, 255, 255, 0.5) !important;
+  }
+  .hero-actions .btn.ghost:hover {
+    background: #ffffff !important;
+    color: #062948 !important;
+  }
+  
+  /* Στο Desktop (μεγάλες οθόνες): Λευκά γράμματα στο μενού (όταν είναι στην κορυφή) και στο hero-meta */
+  @media (min-width: 561px) {
+    .topbar:not(.scrolled) .nav-links a { color: rgba(255, 255, 255, 0.9) !important; }
+    .topbar:not(.scrolled) .nav-links a:hover { color: #ffffff !important; }
+    .topbar:not(.scrolled) .nav-phone { color: #ffffff !important; }
+    .topbar:not(.scrolled) .brand-txt strong { color: #ffffff !important; }
+    .topbar:not(.scrolled) .brand-txt span { color: rgba(255, 255, 255, 0.7) !important; }
+    .topbar:not(.scrolled) .hamburger span { background: #ffffff !important; }
+    .topbar:not(.scrolled) .brand-mark { background: rgba(255,255,255,0.15) !important; border-color: rgba(255,255,255,0.2) !important; }
+
+    .hero-meta .m strong { color: #ffffff !important; }
+    .hero-meta .m span { color: rgba(255, 255, 255, 0.75) !important; }
   }
   /* credit line in footer */
   .cb-credit{margin-top:14px;font-size:12.5px;color:var(--muted);text-align:center}
