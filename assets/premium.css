@@ -217,7 +217,7 @@ body.menu-open .overlay{opacity:1;pointer-events:auto}
 .exam h4{font-family:"Fraunces",serif;font-weight:500;font-size:18px;margin:0 0 6px;color:var(--ink)}
 .exam p{font-size:12.5px;color:var(--muted);margin:0;line-height:1.5}
 .exam .home-tag{position:absolute;top:16px;right:16px;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;
-  background:var(--accent);color:#fff;padding:4px 8px;border-radius:999px;font-weight:600}
+  background:#25d366;color:#fff;padding:4px 8px;border-radius:999px;font-weight:600}
 
 /* ---------- hours ---------- */
 .hours{background:var(--cream)}
