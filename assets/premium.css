@@ -365,7 +365,7 @@ footer{background:var(--cream);color:var(--muted);padding:54px 0 34px;border-top
   .shead{margin-bottom:40px}
 
   .hero{min-height:auto;padding:108px 0 58px;background:#fff}
-  .hero::before{background:rgba(255,255,255,.78)}
+  .hero::before{background:transparent}
   .hero .shell{width:calc(100% - 52px)}
   .hero-text{text-align:center}
   .hero-text .eyebrow{font-size:10.5px;letter-spacing:.12em;margin-bottom:18px;justify-content:center}
