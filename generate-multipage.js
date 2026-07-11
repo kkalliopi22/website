@@ -61,10 +61,10 @@ const servicesSectionMatch = indexHtml.match(/(<section class="section" id="serv
 if(servicesSectionMatch) {
   let svcContent = servicesSectionMatch[1];
   // Replace links inside services content to point to individual pages
-  services.forEach(s => {
-    // A bit hacky but we can wrap the service heads with a link to their slug
-    svcContent = svcContent.replace(`<h3>${s.title}</h3>`, `<a href="service-${s.slug}.html" style="color:inherit;text-decoration:none;"><h3>${s.title}</h3></a>`);
-  });
+  // services.forEach(s => {
+  //   // A bit hacky but we can wrap the service heads with a link to their slug
+  //   svcContent = svcContent.replace(`<h3>${s.title}</h3>`, `<a href="service-${s.slug}.html" style="color:inherit;text-decoration:none;"><h3>${s.title}</h3></a>`);
+  // });
   buildPage('services.html', 'Υπηρεσίες Νοσηλευτικής Φροντίδας', 'Δείτε τις προσφερόμενες νοσηλευτικές υπηρεσίες από την Καλλιόπη Κολοβού.', svcContent);
 }
 
