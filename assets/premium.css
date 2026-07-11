@@ -70,8 +70,8 @@ h1,h2,h3,.display{
 .brand{display:flex;align-items:center;gap:13px}
 .brand-mark{position:relative;width:52px;height:52px;display:grid;place-items:center;flex:none;padding:4px;border:1px solid color-mix(in srgb,var(--accent) 26%,var(--line));border-radius:16px;background:rgba(255,255,255,.88);box-shadow:0 8px 22px rgba(6,31,53,.08);overflow:hidden}
 .brand-logo{width:100%;height:100%;object-fit:cover;object-position:right top;border-radius:12px}
-.brand-txt strong{display:block;font-family:"Fraunces",serif;font-weight:600;font-size:19px;line-height:1;color:var(--ink)}
-.brand-txt span{display:block;margin-top:4px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.brand-txt strong{display:block;font-family:"Fraunces",serif;font-weight:600;font-size:19px;line-height:1;color:var(--accent-deep)}
+.brand-txt span{display:block;margin-top:4px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#cda776}
 .nav-links{display:flex;align-items:center;gap:30px;font-size:13.5px;font-weight:500}
 .nav-links a{position:relative;color:var(--ink-2);transition:color .25s ease;padding:4px 0}
 .nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--accent);
