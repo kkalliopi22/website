@@ -189,7 +189,7 @@ body.menu-open .overlay{opacity:1;pointer-events:auto}
 .svc-list{border-top:1px solid var(--line)}
 .svc-row{border-bottom:1px solid var(--line);cursor:pointer;transition:padding .4s var(--ease)}
 .svc-head{display:grid;grid-template-columns:54px 1fr auto;gap:22px;align-items:center;padding:30px 6px;transition:color .3s}
-.svc-row .no{font-family:"Fraunces",serif;font-style:italic;color:var(--gold);font-size:17px}
+.svc-row .no{font-family:"Fraunces",serif;font-style:italic;color:#25d366;font-size:17px}
 .svc-row h3{font-size:clamp(22px,2.6vw,30px);font-weight:500;margin:0;transition:transform .4s var(--ease),color .3s}
 .svc-row .ico{width:42px;height:42px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;
   transition:.4s var(--ease);color:var(--accent)}
@@ -211,7 +211,7 @@ body.menu-open .overlay{opacity:1;pointer-events:auto}
 .exam{position:relative;padding:26px 22px;border:1px solid var(--line);border-radius:var(--r);
   background:var(--white);cursor:pointer;transition:transform .4s var(--ease),box-shadow .35s ease,border-color .35s ease;min-height:178px;display:flex;flex-direction:column;justify-content:space-between}
 .exam:hover{transform:translateY(-6px);border-color:var(--accent);box-shadow:var(--shadow-s)}
-.exam .enum{font-family:"Fraunces",serif;font-style:italic;color:var(--accent);font-size:14px}
+.exam .enum{font-family:"Fraunces",serif;font-style:italic;color:#25d366;font-size:14px}
 .exam .eico{width:40px;height:40px;color:var(--accent);margin-bottom:14px}
 .exam .eico svg{width:40px;height:40px}
 .exam h4{font-family:"Fraunces",serif;font-weight:500;font-size:18px;margin:0 0 6px;color:var(--ink)}
