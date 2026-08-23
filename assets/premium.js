@@ -167,15 +167,8 @@
 
   /* ===== OPENING HOURS LOGIC (live) ===== */
   // schedule[day] = array of [startMin, endMin]; day 0 = Sunday
-  var schedule = window.CLINIC_SCHEDULE || {
-    1:[[540,840],[1020,1260]], // Mon 9-14, 17-21
-    2:[[540,840],[1020,1260]], // Tue
-    3:[[1020,1260]],           // Wed 17-21
-    4:[[540,840],[1020,1260]], // Thu
-    5:[[540,840]],             // Fri 9-14
-    6:[],                      // Sat
-    0:[]                       // Sun
-  };
+  // Default: no fixed opening hours — everything is by appointment ("κατόπιν συνεννόησης")
+  var schedule = window.CLINIC_SCHEDULE || {1:[],2:[],3:[],4:[],5:[],6:[],0:[]};
   var dayNamesGen = ['Κυριακή','Δευτέρα','Τρίτη','Τετάρτη','Πέμπτη','Παρασκευή','Σάββατο'];
   function fmt(m){ var h=Math.floor(m/60), mm=m%60; return (h<10?'0':'')+h+':'+(mm<10?'0':'')+mm; }
 
@@ -190,13 +183,20 @@
     return null;
   }
 
+  var byAppointment = Object.keys(schedule).every(function(d){
+    return !schedule[d] || schedule[d].length===0;
+  });
+
   function refreshStatus(){
     var now=new Date(), day=now.getDay(), mins=now.getHours()*60+now.getMinutes();
-    var slots=schedule[day], openNow=false, closesAt=null;
+    var slots=schedule[day]||[], openNow=false, closesAt=null;
     for(var i=0;i<slots.length;i++){ if(mins>=slots[i][0] && mins<slots[i][1]){ openNow=true; closesAt=slots[i][1]; break; } }
 
     var statusText, subText;
-    if(openNow){
+    if(byAppointment){
+      statusText='Κατόπιν συνεννόησης';
+      subText='Επικοινωνήστε για ραντεβού — προσαρμοζόμαστε στο πρόγραμμά σας.';
+    } else if(openNow){
       statusText='Ανοιχτά τώρα';
       subText='Κλείνει στις '+fmt(closesAt);
     } else {
@@ -208,7 +208,7 @@
       } else { subText='Επικοινωνήστε για ραντεβού'; }
     }
 
-    var dotA=document.getElementById('dotAside'); if(dotA) dotA.classList.toggle('on', openNow);
+    var dotA=document.getElementById('dotAside'); if(dotA) dotA.classList.toggle('on', openNow || byAppointment);
     var lblA=document.getElementById('statusAside'); if(lblA) lblA.textContent = statusText;
     var sub=document.getElementById('subAside'); if(sub) sub.textContent=subText;
 
@@ -220,9 +220,14 @@
     // contact today line
     var ct=document.getElementById('contactToday'), ch=document.getElementById('contactHours');
     if(ct&&ch){
-      ct.textContent = (openNow?'Ανοιχτά σήμερα':'Σήμερα: '+dayNamesGen[day]);
-      var todays=schedule[day];
-      ch.textContent = todays.length ? todays.map(function(s){return fmt(s[0])+'–'+fmt(s[1]);}).join(' · ') : 'Κλειστά — δείτε ωράριο';
+      if(byAppointment){
+        ct.textContent = 'Διαθεσιμότητα';
+        ch.textContent = 'Κατόπιν συνεννόησης';
+      } else {
+        ct.textContent = (openNow?'Ανοιχτά σήμερα':'Σήμερα: '+dayNamesGen[day]);
+        var todays=schedule[day]||[];
+        ch.textContent = todays.length ? todays.map(function(s){return fmt(s[0])+'–'+fmt(s[1]);}).join(' · ') : 'Κατόπιν συνεννόησης';
+      }
     }
   }
 
